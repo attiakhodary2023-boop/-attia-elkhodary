@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>منصة مستر عطيه الخضرى | موجه اللغة الإنجليزية للمرحلة الثانوية</title>
-    <meta name="description" content="منصة مستر عطيه الخضرى لتدريس اللغة الإنجليزية للمرحلة الثانوية — ماجستير طرق التدريس. شرح مبسط، مذكرات PDF، مهارات الترجمة والقطعة والمقال، وامتحانات إلكترونية.">
+    <title>منصة مستر عطيه الخضرى | موجه اللغة الإنجليزية لجميع المراحل</title>
+    <meta name="description" content="منصة مستر عطيه الخضرى لتدريس اللغة الإنجليزية للثانوية العامة، الدبلوم الفني، الإعدادية، والابتدائية — ماجستير طرق التدريس. شرح مبسط، مذكرات PDF، مهارات الترجمة والقطعة والمقال، وامتحانات إلكترونية.">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ar_AR">
-    <meta property="og:title" content="منصة مستر عطيه الخضرى | موجه اللغة الإنجليزية للمرحلة الثانوية">
-    <meta property="og:description" content="طريقك نحو الدرجة النهائية في اللغة الإنجليزية للثانوية العامة مع مستر عطيه الخضرى.">
+    <meta property="og:title" content="منصة مستر عطيه الخضرى | موجه اللغة الإنجليزية">
+    <meta property="og:description" content="طريقك نحو الدرجة النهائية في اللغة الإنجليزية مع مستر عطيه الخضرى.">
 
     <!-- Structured Data for Google Search -->
     <script type="application/ld+json">
@@ -17,11 +17,11 @@
       "@context": "https://schema.org",
       "@type": "EducationalOrganization",
       "name": "منصة مستر عطيه الخضرى للغة الإنجليزية",
-      "description": "منصة تعليمية متخصصة في تدريس اللغة الإنجليزية للمرحلة الثانوية بإشراف مستر عطيه الخضرى موجه اللغة الإنجليزية والحاصل على ماجستير طرق التدريس.",
+      "description": "منصة تعليمية متخصصة في تدريس اللغة الإنجليزية للمراحل الثانوية والدبلوم الفني والإعدادي والابتدائي بإشراف مستر عطيه الخضرى موجه اللغة الإنجليزية والحاصل على ماجستير طرق التدريس.",
       "founder": {
         "@type": "Person",
         "name": "عطيه الخضرى",
-        "jobTitle": "موجه اللغة الإنجليزية للمرحلة الثانوية"
+        "jobTitle": "موجه اللغة الإنجليزية"
       },
       "telephone": ["+201554399698", "+201280334314", "+201095764908"]
     }
@@ -118,17 +118,17 @@
 
     <!-- 1. TOP NAVIGATION BAR -->
     <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md border-b border-brand-gold/20 shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-goldDark flex items-center justify-center text-brand-dark font-black text-2xl shadow-md group-hover:scale-105 transition">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+                    <div class="w-9 h-9 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-goldDark flex items-center justify-center text-brand-dark font-black text-lg sm:text-2xl shadow-md group-hover:scale-105 transition shrink-0">
                         A
                     </div>
-                    <div>
-                        <span class="block text-xl sm:text-2xl font-extrabold text-white tracking-tight leading-none">
+                    <div class="truncate">
+                        <span class="block text-base sm:text-2xl font-extrabold text-white tracking-tight leading-none truncate">
                             مستر <span class="text-brand-gold">عطيه الخضرى</span>
                         </span>
-                        <span class="block text-xs text-slate-300 font-tajawal mt-1">
+                        <span class="hidden sm:block text-xs text-slate-300 font-tajawal mt-1">
                             موجه اللغة الإنجليزية • ماجستير طرق التدريس
                         </span>
                     </div>
@@ -143,20 +143,17 @@
                     <a href="#contact" class="hover:text-brand-gold transition py-2">تواصل معنا</a>
                 </nav>
 
-                <div class="hidden sm:flex items-center gap-3">
-                    <button onclick="openLoginModal()" class="px-4 py-2.5 rounded-xl border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10 text-sm font-bold transition flex items-center gap-2">
-                        <i class="fa-solid fa-user-graduate"></i>
-                        <span>دخول الطلاب</span>
+                <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+                    <button onclick="openLoginModal()" class="px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10 text-xs sm:text-sm font-bold transition whitespace-nowrap">
+                        <span>دخول</span>
                     </button>
-                    <a href="#courses" class="gold-btn px-5 py-2.5 rounded-xl text-brand-dark text-sm font-extrabold shadow-md flex items-center gap-2">
-                        <span>اشترك الآن</span>
-                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    <a href="#courses" class="gold-btn px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-brand-dark text-xs sm:text-sm font-extrabold shadow-md whitespace-nowrap">
+                        <span>اشترك</span>
                     </a>
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-1.5 sm:p-2.5 rounded-lg sm:rounded-xl text-brand-gold hover:bg-brand-slate transition focus:outline-none shrink-0" aria-label="القائمة">
+                        <i class="fa-solid fa-bars text-lg sm:text-2xl"></i>
+                    </button>
                 </div>
-
-                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-brand-gold hover:bg-brand-slate transition focus:outline-none" aria-label="القائمة">
-                    <i class="fa-solid fa-bars text-2xl"></i>
-                </button>
             </div>
         </div>
 
@@ -185,17 +182,17 @@
                 <div class="lg:col-span-7 text-center lg:text-right space-y-6">
                     <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brand-slate/90 border border-brand-gold/40 text-brand-goldLight text-xs sm:text-sm font-bold shadow-md">
                         <i class="fa-solid fa-award text-brand-gold text-base"></i>
-                        <span>موجه اللغة الإنجليزية للمرحلة الثانوية • ماجستير طرق التدريس</span>
+                        <span>موجه اللغة الإنجليزية • ماجستير طرق التدريس • ثانوي • فني • إعدادي • ابتدائي</span>
                     </div>
 
                     <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-black leading-tight text-white">
                         طريقك المضمون نحو
                         <span class="gold-gradient-text block mt-1">الدرجة النهائية في الإنجليزي</span>
-                        للثانوية العامة
+                        لكل المراحل الدراسية
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-300 font-tajawal max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                        مع <strong class="text-white">مستر عطيه الخضرى</strong>، افهم قواعد اللغة الإنجليزية ومهارات الترجمة والقطعة والمقال بأحدث أساليب التدريس الأكاديمية المبسطة، وتدرب على أسئلة النظام الجديد خطوة بخطوة.
+                        مع <strong class="text-white">مستر عطيه الخضرى</strong>، افهم قواعد اللغة الإنجليزية ومهارات الديالوج والترجمة والقطعة والمقال بأحدث أساليب التدريس الأكاديمية المبسطة لطلاب <strong class="text-brand-goldLight">الثانوي، الدبلوم الفني، الثالث الإعدادي، والسادس الابتدائي</strong>.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -224,8 +221,8 @@
 
                         <div class="relative rounded-3xl overflow-hidden bg-brand-dark border-2 border-brand-gold/60 shadow-2xl aspect-[4/4.5] flex flex-col justify-between group">
                             <img id="instructor-portrait"
-                                 src="instructor.jpg"
-                                 onerror="if(this.src!=='https://placehold.co/600x680/0b2024/d4af37?text=Mr.+Attia+El-Khodary')this.src='https://placehold.co/600x680/0b2024/d4af37?text=Mr.+Attia+El-Khodary';"
+                                 src="1795628726540-cutout.png"
+                                 onerror="if(this.src!=='instructor.jpg'){this.src='instructor.jpg';}else if(this.src!=='https://placehold.co/600x680/0b2024/d4af37?text=Mr.+Attia+El-Khodary'){this.src='https://placehold.co/600x680/0b2024/d4af37?text=Mr.+Attia+El-Khodary';}"
                                  alt="مستر عطيه الخضرى - موجه اللغة الإنجليزية"
                                  width="600"
                                  height="680"
@@ -239,7 +236,7 @@
 
                             <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-dark via-brand-dark/90 to-transparent pt-12 pb-5 px-5 text-center">
                                 <h2 class="text-xl sm:text-2xl font-black text-brand-gold">مستر عطيه الخضرى</h2>
-                                <p class="text-xs sm:text-sm text-white font-semibold mt-0.5">موجه إنجليزي ثانوي • ماجستير طرق التدريس</p>
+                                <p class="text-xs sm:text-sm text-white font-semibold mt-0.5">موجه لغة إنجليزية • ماجستير طرق التدريس</p>
                             </div>
                         </div>
 
@@ -248,7 +245,7 @@
                                 <i class="fa-solid fa-star"></i>
                             </div>
                             <div class="text-right">
-                                <span class="block text-xs text-slate-500 font-bold">النظام الحديث</span>
+                                <span class="block text-xs text-slate-500 font-bold">جميع المراحل</span>
                                 <span class="block text-sm font-black text-brand-teal">تأسيس + مهارات + مراجعة</span>
                             </div>
                         </div>
@@ -262,7 +259,7 @@
                         <i class="fa-solid fa-chalkboard-user"></i>
                     </div>
                     <h3 class="text-xl sm:text-2xl font-black text-white">خبرة طويلة</h3>
-                    <p class="text-xs sm:text-sm text-slate-300 mt-1">في التوجيه والتدريس للثانوية</p>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1">في التوجيه والتدريس لمختلف المراحل</p>
                 </div>
                 <div class="bg-brand-slate/70 backdrop-blur-sm border border-brand-gold/20 rounded-2xl p-5 text-center">
                     <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center text-xl">
@@ -307,7 +304,7 @@
                                 <span class="w-7 h-7 rounded-lg bg-brand-gold/20 text-brand-gold flex items-center justify-center shrink-0 mt-0.5">
                                     <i class="fa-solid fa-check text-sm"></i>
                                 </span>
-                                <span><strong class="text-white">موجه لغة إنجليزية للمرحلة الثانوية:</strong> دراية كاملة بمواصفات الورقة الامتحانية ونواتج التعلم التي يركز عليها واضعو الامتحانات.</span>
+                                <span><strong class="text-white">موجه لغة إنجليزية:</strong> دراية كاملة بمواصفات الورقة الامتحانية في الثانوي، الدبلوم الفني، الشهادة الإعدادية، والمرحلة الابتدائية.</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <span class="w-7 h-7 rounded-lg bg-brand-gold/20 text-brand-gold flex items-center justify-center shrink-0 mt-0.5">
@@ -319,7 +316,7 @@
                                 <span class="w-7 h-7 rounded-lg bg-brand-gold/20 text-brand-gold flex items-center justify-center shrink-0 mt-0.5">
                                     <i class="fa-solid fa-check text-sm"></i>
                                 </span>
-                                <span><strong class="text-white">إتقان مهارات الامتحان (Skills):</strong> تدريب عملي مكثف على قطع الفهم (Comprehension)، الترجمة، وكتابة المقال (Essay) والقصة.</span>
+                                <span><strong class="text-white">إتقان مهارات الامتحان:</strong> تدريب عملي مكثف على الديالوج، قطع الفهم، الترجمة، البرجراف والمقال، والمواقف العملية.</span>
                             </li>
                         </ul>
                     </div>
@@ -335,7 +332,7 @@
                     </div>
 
                     <p class="text-slate-600 text-base sm:text-lg leading-relaxed font-tajawal">
-                        تعتمد منهجيتنا في تدريس اللغة الإنجليزية للمرحلة الثانوية على الفهم العميق والتطبيق المستمر بدلاً من التلقين. بصفتي <strong class="text-brand-teal">موجهاً للغة الإنجليزية وحاصلاً على درجة الماجستير في طرق التدريس</strong>، صممت هذه المنصة لتكون بمثابة فصل دراسي متكامل يرافق الطالب في منزله على مدار الساعة.
+                        تعتمد منهجيتنا في تدريس اللغة الإنجليزية على الفهم العميق والتطبيق المستمر بدلاً من التلقين. بصفتي <strong class="text-brand-teal">موجهاً للغة الإنجليزية وحاصلاً على درجة الماجستير في طرق التدريس</strong>، صممت هذه المنصة لتخدم طلابنا في <strong class="text-brand-teal">المرحلة الثانوية، التعليم الفني (دبلوم فني)، الصف الثالث الإعدادي، والصف السادس الابتدائي</strong> بأسلوب منظم وميسر.
                     </p>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -354,8 +351,8 @@
                                 <i class="fa-solid fa-list-check"></i>
                             </div>
                             <div>
-                                <h4 class="font-extrabold text-brand-teal text-base">حل الكتب الخارجية</h4>
-                                <p class="text-sm text-slate-500 mt-1 font-tajawal">حل وتحليل أهم أسئلة الكتب الخارجية والنماذج الاسترشادية للوزارة.</p>
+                                <h4 class="font-extrabold text-brand-teal text-base">حل الكتب والنماذج المتوقعة</h4>
+                                <p class="text-sm text-slate-500 mt-1 font-tajawal">حل وتحليل أهم أسئلة الكتب والنماذج الاسترشادية والامتحانات المتوقعة لكل مرحلة.</p>
                             </div>
                         </div>
                     </div>
@@ -367,29 +364,38 @@
     <!-- 4. COURSES & GRADES SECTION -->
     <section id="courses" class="py-16 lg:py-24 bg-slate-100/80 border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
+            <div class="text-center max-w-4xl mx-auto mb-12">
                 <span class="inline-block px-4 py-1.5 rounded-full bg-brand-teal/10 text-brand-teal font-extrabold text-xs sm:text-sm mb-3">
-                    المحتوى الدراسي للمرحلة الثانوية
+                    المحتوى الدراسي لجميع المراحل
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-black text-brand-teal">
-                    اختر صفك الدراسي وابدأ رحلة التفوق
+                    اختر مرحلتك الدراسية وابدأ رحلة التفوق
                 </h2>
                 <p class="text-slate-600 mt-3 font-tajawal text-base sm:text-lg">
                     كورسات متكاملة مصممة بعناية لتغطية كافة أجزاء المنهج والمهارات مع متابعة دورية لكل طالب.
                 </p>
 
                 <div class="mt-8 inline-flex flex-wrap justify-center gap-2 p-2 bg-white rounded-2xl shadow-sm border border-slate-200">
-                    <button onclick="filterCourses('all', this)" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-extrabold transition bg-brand-teal text-white shadow">
-                        جميع الصفوف
+                    <button onclick="filterCourses('all', this)" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-extrabold transition bg-brand-teal text-white shadow">
+                        جميع المراحل
                     </button>
-                    <button onclick="filterCourses('grade3', this)" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
-                        الصف الثالث الثانوي
+                    <button onclick="filterCourses('grade3', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        الثالث الثانوي
                     </button>
-                    <button onclick="filterCourses('grade2', this)" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
-                        الصف الثاني الثانوي
+                    <button onclick="filterCourses('grade2', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        الثاني الثانوي
                     </button>
-                    <button onclick="filterCourses('grade1', this)" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
-                        الصف الأول الثانوي
+                    <button onclick="filterCourses('grade1', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        الأول الثانوي
+                    </button>
+                    <button onclick="filterCourses('tech3', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        الثالث الدبلوم الفني
+                    </button>
+                    <button onclick="filterCourses('prep3', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        الثالث الإعدادي
+                    </button>
+                    <button onclick="filterCourses('prim6', this)" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-extrabold transition text-slate-600 hover:bg-slate-100">
+                        السادس الابتدائي
                     </button>
                 </div>
             </div>
@@ -410,7 +416,7 @@
                                 باقة المنهج الكامل + المراجعات النهائية (3 ثانوي)
                             </h3>
                             <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
-                                شرح تفصيلي لجميع وحدات المنهج، القصة (Great Expectations)، وحل امتحانات شاملة.
+                                شرح تفصيلي لجميع وحدات المنهج، القصة، وحل امتحانات شاملة.
                             </p>
                         </div>
 
@@ -441,7 +447,7 @@
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>احجز الآن عبر واتساب</span>
                         </a>
-                        <button onclick="openCourseModal('باقة المنهج الكامل - الصف الثالث الثانوي', 'الوحدة الأولى: Read all about it + تأسيس الأزمنة + حل 100 سؤال بنظام الامتحان')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                        <button onclick="openCourseModal('باقة المنهج الكامل - الصف الثالث الثانوي', 'شرح تفصيلي للوحدات + تأسيس الأزمنة + حل أسئلة بنظام الامتحان')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-play-circle"></i>
                             <span>معاينة المحتوى</span>
                         </button>
@@ -463,7 +469,7 @@
                                 ورشة فرم المهارات والترجمة والمقال (Skills Workshop)
                             </h3>
                             <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
-                                اضمن درجات المهارات التي تمثل نصف امتحان الثانوية العامة بأسلوب علمي مبسط.
+                                اضمن درجات المهارات بأسلوب علمي مبسط ومفاتيح حل سريعة.
                             </p>
                         </div>
 
@@ -475,7 +481,7 @@
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-magnifying-glass-chart text-brand-teal w-5 text-center"></i>
-                                    <span>استراتيجيات حل قطع الفهم الطويلة واستنتاج المعاني الصعبة</span>
+                                    <span>استراتيجيات حل قطع الفهم واستنتاج المعاني الصعبة</span>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-pen-nib text-brand-crimson w-5 text-center"></i>
@@ -494,7 +500,7 @@
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>احجز الآن عبر واتساب</span>
                         </a>
-                        <button onclick="openCourseModal('ورشة فرم المهارات والترجمة - 3 ثانوي', 'كيف تتعامل مع قطعة الفهم وتستخرج الفكرة الرئيسية + تدريبات ترجمة متدرجة')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                        <button onclick="openCourseModal('ورشة فرم المهارات والترجمة - 3 ثانوي', 'استراتيجيات قطعة الفهم والترجمة وكتابة المقال والقالب الذهبي')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-play-circle"></i>
                             <span>معاينة المحتوى</span>
                         </button>
@@ -516,7 +522,7 @@
                                 باقة التفوق والتأسيس للصف الثاني الثانوي
                             </h3>
                             <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
-                                شرح كامل لمنهج الترم الأول والثاني مع تأسيس قوي يجهزك للثالثة ثانوي بثقة.
+                                شرح كامل للمنهج مع تأسيس قوي يجهزك للثالثة ثانوي بثقة.
                             </p>
                         </div>
 
@@ -528,7 +534,7 @@
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-book text-brand-teal w-5 text-center"></i>
-                                    <span>تبسيط مسرحية King Lear بأسلوب شيق وأسئلة تفكير نقدي</span>
+                                    <span>تبسيط القصة بأسلوب شيق وأسئلة تفكير نقدي</span>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-clipboard-check text-emerald-600 w-5 text-center"></i>
@@ -543,7 +549,7 @@
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>احجز الآن عبر واتساب</span>
                         </a>
-                        <button onclick="openCourseModal('باقة الصف الثاني الثانوي', 'شرح قواعد الوحدة الأولى + تدريبات على الترجمة والمقال')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                        <button onclick="openCourseModal('باقة الصف الثاني الثانوي', 'شرح قواعد الوحدات + تدريبات على القطعة والترجمة والمقال')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-play-circle"></i>
                             <span>معاينة المحتوى</span>
                         </button>
@@ -565,7 +571,7 @@
                                 باقة الانطلاقة في اللغة الإنجليزية (1 ثانوي)
                             </h3>
                             <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
-                                افهم نظام المرحلة الثانوية الجديد من أول يوم وتفوق في اللغة الإنجليزية بدون تعقيد.
+                                افهم نظام المرحلة الثانوية من أول يوم وتفوق في اللغة الإنجليزية بدون تعقيد.
                             </p>
                         </div>
 
@@ -573,15 +579,15 @@
                             <ul class="space-y-3 text-sm text-slate-700 font-medium">
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-seedling text-emerald-600 w-5 text-center"></i>
-                                    <span>كورس تأسيس شامل لنقل الطالب من المرحلة الإعدادية للثانوية</span>
+                                    <span>كورس تأسيس شامل لنقل الطالب من الإعدادية للثانوية</span>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-video text-brand-goldDark w-5 text-center"></i>
-                                    <span>شرح المنهج وقصة Treasure Island بطريقة ممتعة وسهلة</span>
+                                    <span>شرح المنهج والقصة بطريقة ممتعة وسهلة</span>
                                 </li>
                                 <li class="flex items-center gap-3">
                                     <i class="fa-solid fa-file-pdf text-brand-crimson w-5 text-center"></i>
-                                    <span>مذكرات شاملة وتدريبات مكثفة بنظام التابلت</span>
+                                    <span>مذكرات شاملة وتدريبات مكثفة بنظام الأسئلة الحديثة</span>
                                 </li>
                             </ul>
                         </div>
@@ -592,7 +598,154 @@
                             <i class="fa-brands fa-whatsapp text-lg"></i>
                             <span>احجز الآن عبر واتساب</span>
                         </a>
-                        <button onclick="openCourseModal('باقة الانطلاقة - الصف الأول الثانوي', 'كورس التأسيس + شرح الوحدة الأولى والتدريب على أسئلة الفهم')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                        <button onclick="openCourseModal('باقة الانطلاقة - الصف الأول الثانوي', 'كورس التأسيس + شرح الوحدات والتدريب على أسئلة الفهم والمهارات')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play-circle"></i>
+                            <span>معاينة المحتوى</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="tech3">
+                    <div>
+                        <div class="bg-gradient-to-l from-brand-dark to-brand-slate p-6 text-white relative">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3.5 py-1 rounded-lg bg-brand-gold text-brand-dark text-xs font-black">
+                                    الصف الثالث الثانوي الفني (دبلوم فني)
+                                </span>
+                                <span class="text-xs text-brand-goldLight font-bold">
+                                    صناعي • تجاري • زراعي
+                                </span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-black leading-snug">
+                                باقة التفوق والامتحانات المتوقعة (3 دبلوم فني)
+                            </h3>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
+                                شرح مبسط للمصطلحات والقواعد والمهارات العملية والنماذج المتوقعة للتعليم الفني.
+                            </p>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-helmet-safety text-brand-goldDark w-5 text-center"></i>
+                                    <span>مصطلحات السلامة المهنية والورش والتجارة والزراعة بأسلوب سهل</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-file-pdf text-brand-crimson w-5 text-center"></i>
+                                    <span>مذكرات مراجعة ونماذج امتحانات متوقعة بصيغة PDF</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-clipboard-check text-emerald-600 w-5 text-center"></i>
+                                    <span>تدريب على القطعة والترجمة والمواقف العملية والبرجراف</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0 flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/201554399698?text=السلام%20عليكم%20مستر%20عطيه،%20أريد%20الاشتراك%20في%20(باقة%20الصف%20الثالث%20الثانوي%20الفني%20دبلوم%20فني)" target="_blank" rel="noopener noreferrer" class="flex-1 gold-btn py-3.5 px-4 rounded-xl text-brand-dark font-extrabold text-sm text-center flex items-center justify-center gap-2 shadow">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>احجز الآن عبر واتساب</span>
+                        </a>
+                        <button onclick="openCourseModal('باقة الصف الثالث الثانوي الفني (دبلوم فني)', 'شرح القواعد والمصطلحات الفنية + حل نماذج امتحانات شاملة')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play-circle"></i>
+                            <span>معاينة المحتوى</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="prep3">
+                    <div>
+                        <div class="bg-gradient-to-l from-brand-teal to-brand-slate p-6 text-white relative">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3.5 py-1 rounded-lg bg-brand-gold text-brand-dark text-xs font-black">
+                                    الصف الثالث الإعدادي
+                                </span>
+                                <span class="text-xs text-brand-goldLight font-bold">
+                                    الشهادة الإعدادية
+                                </span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-black leading-snug">
+                                باقة الدرجة النهائية للشهادة الإعدادية (3 إعدادي)
+                            </h3>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
+                                إتقان الديالوج، القطعة، الجرامر، والبرجراف ونماذج المحافظات والامتحانات المتوقعة.
+                            </p>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-comments text-brand-goldDark w-5 text-center"></i>
+                                    <span>تدريبات مكثفة على تكوين الأسئلة والإجابات في سؤال الديالوج</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-file-pdf text-brand-crimson w-5 text-center"></i>
+                                    <span>مذكرات نهائية وبنك أسئلة متوقعة للشهادة الإعدادية</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-pen-to-square text-emerald-600 w-5 text-center"></i>
+                                    <span>نماذج برجراف جاهزة ومبسطة بأفكار تضمن الدرجة الكاملة</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0 flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/201554399698?text=السلام%20عليكم%20مستر%20عطيه،%20أريد%20الاشتراك%20في%20(باقة%20الصف%20الثالث%20الإعدادي)" target="_blank" rel="noopener noreferrer" class="flex-1 gold-btn py-3.5 px-4 rounded-xl text-brand-dark font-extrabold text-sm text-center flex items-center justify-center gap-2 shadow">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>احجز الآن عبر واتساب</span>
+                        </a>
+                        <button onclick="openCourseModal('باقة الصف الثالث الإعدادي', 'شرح الديالوج والقواعد والقطعة والبرجراف + نماذج امتحانات متوقعة')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play-circle"></i>
+                            <span>معاينة المحتوى</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between md:col-span-2" data-grade="prim6">
+                    <div>
+                        <div class="bg-gradient-to-l from-brand-dark to-brand-teal p-6 text-white relative">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3.5 py-1 rounded-lg bg-white text-brand-teal text-xs font-black">
+                                    الصف السادس الابتدائي
+                                </span>
+                                <span class="text-xs text-brand-goldLight font-bold">
+                                    تأسيس + مراجعات وامتحانات
+                                </span>
+                            </div>
+                            <h3 class="text-xl sm:text-2xl font-black leading-snug">
+                                باقة التأسيس والتفوق للصف السادس الابتدائي (6 ابتدائي)
+                            </h3>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-2 font-tajawal">
+                                تبسيط الكلمات والقواعد وترتيب الجمل والقطعة والبرجراف للطفل وولي الأمر بأسلوب محبب ومنظم.
+                            </p>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-star text-brand-goldDark w-5 text-center"></i>
+                                    <span>حفظ وتثبيت الكلمات والقواعد بأسلوب سهل وممتع</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-file-pdf text-brand-crimson w-5 text-center"></i>
+                                    <span>مذكرات مراجعة ونماذج امتحانات جاهزة للطباعة</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <i class="fa-solid fa-clipboard-check text-emerald-600 w-5 text-center"></i>
+                                    <span>تدريب على ترتيب الجمل، القطعة، والبرجراف خطوة بخطوة</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0 flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/201554399698?text=السلام%20عليكم%20مستر%20عطيه،%20أريد%20الاشتراك%20في%20(باقة%20الصف%20السادس%20الابتدائي)" target="_blank" rel="noopener noreferrer" class="flex-1 gold-btn py-3.5 px-4 rounded-xl text-brand-dark font-extrabold text-sm text-center flex items-center justify-center gap-2 shadow">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>احجز الآن عبر واتساب</span>
+                        </a>
+                        <button onclick="openCourseModal('باقة الصف السادس الابتدائي', 'تأسيس القواعد والكلمات + ترتيب الجمل والقطعة والبرجراف + نماذج امتحانات')" class="py-3.5 px-4 rounded-xl border border-slate-300 hover:border-brand-teal text-brand-teal font-bold text-sm transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-play-circle"></i>
                             <span>معاينة المحتوى</span>
                         </button>
@@ -610,7 +763,7 @@
                     جرب نظام الامتحانات الإلكترونية على المنصة
                 </span>
                 <h2 class="text-2xl sm:text-4xl font-black text-brand-teal">
-                    اختبر مستواك في أسئلة الثانوية العامة
+                    اختبر مستواك في أسئلة اللغة الإنجليزية
                 </h2>
                 <p class="text-slate-600 mt-2 font-tajawal">
                     أجب على الـ 3 أسئلة التالية وشاهد نتيجتك وتفسير الإجابة فوراً بنفس أسلوب شرح مستر عطيه.
@@ -718,7 +871,7 @@
                     قصص نجاح وتفوق
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-black text-brand-teal">
-                    آراء طلابنا وأوائل الثانوية العامة
+                    آراء طلابنا وأوائل المراحل الدراسية
                 </h2>
                 <p class="text-slate-600 mt-2 font-tajawal">
                     فخورون بكل طالب وطالبة حققوا الدرجات النهائية في اللغة الإنجليزية بفضل الله ثم المتابعة المستمرة.
@@ -732,17 +885,17 @@
                             <div class="flex text-brand-gold text-sm gap-1">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
-                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">50 / 50 إنجليزي</span>
+                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">الدرجة النهائية</span>
                         </div>
                         <p class="text-slate-600 font-tajawal text-sm sm:text-base leading-relaxed">
-                            "كنت بخاف جداً من قطعة الفهم والترجمة في تالتة ثانوي، لكن طريقة شرح مستر عطيه الخضرى خلتني أحل أي قطعة بثقة، والحمد لله قفلت المادة."
+                            "كنت بخاف جداً من قطعة الفهم والترجمة، لكن طريقة شرح مستر عطيه الخضرى خلتني أحل أي سؤال بثقة، والحمد لله قفلت المادة."
                         </p>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
                         <div class="w-10 h-10 rounded-full bg-brand-teal text-brand-gold font-bold flex items-center justify-center">م</div>
                         <div>
                             <h4 class="font-extrabold text-brand-teal text-sm">محمد أحمد محمود</h4>
-                            <span class="text-xs text-slate-500">طالب ثانوية عامة - علمي علوم</span>
+                            <span class="text-xs text-slate-500">طالب ثانوية عامة</span>
                         </div>
                     </div>
                 </div>
@@ -753,7 +906,7 @@
                             <div class="flex text-brand-gold text-sm gap-1">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
-                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">49.5 / 50 إنجليزي</span>
+                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">تفوق وتميز</span>
                         </div>
                         <p class="text-slate-600 font-tajawal text-sm sm:text-base leading-relaxed">
                             "أجمل حاجة في المنصة إن الجرامر بيتشرح بأسلوب أكاديمي منظم جداً من غير تعقيد، والمذكرات فيها كل أفكار الامتحانات."
@@ -763,7 +916,7 @@
                         <div class="w-10 h-10 rounded-full bg-brand-teal text-brand-gold font-bold flex items-center justify-center">س</div>
                         <div>
                             <h4 class="font-extrabold text-brand-teal text-sm">سارة إبراهيم</h4>
-                            <span class="text-xs text-slate-500">طالبة ثانوية عامة - أدبي</span>
+                            <span class="text-xs text-slate-500">طالبة الشهادة الإعدادية</span>
                         </div>
                     </div>
                 </div>
@@ -774,17 +927,17 @@
                             <div class="flex text-brand-gold text-sm gap-1">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                             </div>
-                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black">الأول على المدرسة</span>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black">الأول على الفصل</span>
                         </div>
                         <p class="text-slate-600 font-tajawal text-sm sm:text-base leading-relaxed">
-                            "الامتحانات الإلكترونية بعد كل حصة خلتني أتعود على نظام الأسئلة الجديد وأعرف نقاط ضعفي أول بأول. شكراً لحضرتك يا مستر."
+                            "الامتحانات الإلكترونية والنماذج المتوقعة خلتني أتعود على شكل الأسئلة وأعرف نقاط ضعفي أول بأول. شكراً لحضرتك يا مستر."
                         </p>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
                         <div class="w-10 h-10 rounded-full bg-brand-teal text-brand-gold font-bold flex items-center justify-center">ع</div>
                         <div>
                             <h4 class="font-extrabold text-brand-teal text-sm">عمر خالد</h4>
-                            <span class="text-xs text-slate-500">الصف الثاني الثانوي</span>
+                            <span class="text-xs text-slate-500">طالب دبلوم فني</span>
                         </div>
                     </div>
                 </div>
@@ -803,11 +956,11 @@
                         </div>
                         <div>
                             <h3 class="text-2xl font-black text-white">مستر <span class="text-brand-gold">عطيه الخضرى</span></h3>
-                            <p class="text-xs text-slate-300">موجه انجليزي ثانوي • ماجستير طرق التدريس</p>
+                            <p class="text-xs text-slate-300">موجه لغة إنجليزية • ماجستير طرق التدريس</p>
                         </div>
                     </div>
                     <p class="text-slate-300 font-tajawal text-sm leading-relaxed max-w-md">
-                        منصة تعليمية متخصصة في تدريس اللغة الإنجليزية للمرحلة الثانوية وفق أحدث طرق التدريس المعتمدة ومواصفات النظام الحديث.
+                        منصة تعليمية متخصصة في تدريس اللغة الإنجليزية للمراحل الثانوية، الدبلوم الفني، الإعدادية، والابتدائية وفق أحدث طرق التدريس المعتمدة.
                     </p>
                 </div>
 
@@ -816,7 +969,7 @@
                     <ul class="space-y-2 text-sm text-slate-300">
                         <li><a href="#home" class="hover:text-brand-gold transition">الرئيسية</a></li>
                         <li><a href="#about" class="hover:text-brand-gold transition">عن مستر عطيه الخضرى</a></li>
-                        <li><a href="#courses" class="hover:text-brand-gold transition">كورسات الثانوية العامة</a></li>
+                        <li><a href="#courses" class="hover:text-brand-gold transition">كورسات المراحل الدراسية</a></li>
                         <li><a href="#quiz" class="hover:text-brand-gold transition">اختبر مستواك مجاناً</a></li>
                     </ul>
                 </div>
