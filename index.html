@@ -118,17 +118,17 @@
 
     <!-- 1. TOP NAVIGATION BAR -->
     <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md border-b border-brand-gold/20 shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-goldDark flex items-center justify-center text-brand-dark font-black text-2xl shadow-md group-hover:scale-105 transition">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+                    <div class="w-9 h-9 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-goldDark flex items-center justify-center text-brand-dark font-black text-lg sm:text-2xl shadow-md group-hover:scale-105 transition shrink-0">
                         A
                     </div>
-                    <div>
-                        <span class="block text-xl sm:text-2xl font-extrabold text-white tracking-tight leading-none">
+                    <div class="truncate">
+                        <span class="block text-base sm:text-2xl font-extrabold text-white tracking-tight leading-none truncate">
                             مستر <span class="text-brand-gold">عطيه الخضرى</span>
                         </span>
-                        <span class="block text-xs text-slate-300 font-tajawal mt-1">
+                        <span class="hidden sm:block text-xs text-slate-300 font-tajawal mt-1">
                             موجه اللغة الإنجليزية • ماجستير طرق التدريس
                         </span>
                     </div>
@@ -143,20 +143,17 @@
                     <a href="#contact" class="hover:text-brand-gold transition py-2">تواصل معنا</a>
                 </nav>
 
-                <div class="hidden sm:flex items-center gap-3">
-                    <button onclick="openLoginModal()" class="px-4 py-2.5 rounded-xl border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10 text-sm font-bold transition flex items-center gap-2">
-                        <i class="fa-solid fa-user-graduate"></i>
-                        <span>دخول الطلاب</span>
+                <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+                    <button onclick="openLoginModal()" class="px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl border border-brand-gold/50 text-brand-gold hover:bg-brand-gold/10 text-xs sm:text-sm font-bold transition whitespace-nowrap">
+                        <span>دخول</span>
                     </button>
-                    <a href="#courses" class="gold-btn px-5 py-2.5 rounded-xl text-brand-dark text-sm font-extrabold shadow-md flex items-center gap-2">
-                        <span>اشترك الآن</span>
-                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    <a href="#courses" class="gold-btn px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-brand-dark text-xs sm:text-sm font-extrabold shadow-md whitespace-nowrap">
+                        <span>اشترك</span>
                     </a>
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-1.5 sm:p-2.5 rounded-lg sm:rounded-xl text-brand-gold hover:bg-brand-slate transition focus:outline-none shrink-0" aria-label="القائمة">
+                        <i class="fa-solid fa-bars text-lg sm:text-2xl"></i>
+                    </button>
                 </div>
-
-                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-brand-gold hover:bg-brand-slate transition focus:outline-none" aria-label="القائمة">
-                    <i class="fa-solid fa-bars text-2xl"></i>
-                </button>
             </div>
         </div>
 
@@ -404,7 +401,6 @@
             </div>
 
             <div id="courses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- 3rd Secondary -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="grade3">
                     <div>
                         <div class="bg-gradient-to-l from-brand-dark to-brand-slate p-6 text-white relative">
@@ -458,7 +454,6 @@
                     </div>
                 </div>
 
-                <!-- 3rd Secondary Skills -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="grade3">
                     <div>
                         <div class="bg-gradient-to-l from-brand-teal to-brand-slate p-6 text-white relative">
@@ -512,7 +507,6 @@
                     </div>
                 </div>
 
-                <!-- 2nd Secondary -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="grade2">
                     <div>
                         <div class="bg-gradient-to-l from-brand-dark to-brand-teal p-6 text-white relative">
@@ -562,7 +556,6 @@
                     </div>
                 </div>
 
-                <!-- 1st Secondary -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="grade1">
                     <div>
                         <div class="bg-gradient-to-l from-brand-slate to-brand-teal p-6 text-white relative">
@@ -612,7 +605,6 @@
                     </div>
                 </div>
 
-                <!-- 3rd Technical Secondary (دبلوم فني) -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="tech3">
                     <div>
                         <div class="bg-gradient-to-l from-brand-dark to-brand-slate p-6 text-white relative">
@@ -662,7 +654,6 @@
                     </div>
                 </div>
 
-                <!-- 3rd Prep (الشهادة الإعدادية) -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between" data-grade="prep3">
                     <div>
                         <div class="bg-gradient-to-l from-brand-teal to-brand-slate p-6 text-white relative">
@@ -712,7 +703,6 @@
                     </div>
                 </div>
 
-                <!-- 6th Primary (السادس الابتدائي) -->
                 <div class="course-card card-hover bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md flex flex-col justify-between md:col-span-2" data-grade="prim6">
                     <div>
                         <div class="bg-gradient-to-l from-brand-dark to-brand-teal p-6 text-white relative">
